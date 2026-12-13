@@ -102,5 +102,5 @@ test("a blocked storage never breaks the calculator", () => {
 test("storage keys follow the name:key:version convention", () => {
   const keys = Object.values(STORAGE_KEYS);
   assert.equal(new Set(keys).size, keys.length);
-  for (const key of keys) assert.match(key, /^retro-calculator:[a-z]+:v1$/);
+  for (const key of keys) assert.match(key, /^nm-79:[a-z]+:v1$/);
 });

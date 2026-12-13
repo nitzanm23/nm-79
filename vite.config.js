@@ -2,7 +2,7 @@
  * NM-79 Retro Calculator: Vite config.
  *
  * Build settings and the PWA: manifest, icons, and the precached app, so the calculator opens
- * offline after the first visit. DEPLOY_BASE sets the base path, such as /retro-calculator/
+ * offline after the first visit. DEPLOY_BASE sets the base path, such as /nm-79/
  * on GitHub Pages.
  */
 

@@ -7,7 +7,7 @@
  */
 
 export const STORAGE_KEYS = {
-  settings: "retro-calculator:settings:v1",
-  memory: "retro-calculator:memory:v1",
-  tape: "retro-calculator:tape:v1",
+  settings: "nm-79:settings:v1",
+  memory: "nm-79:memory:v1",
+  tape: "nm-79:tape:v1",
 };

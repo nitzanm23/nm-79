@@ -23,10 +23,10 @@ concurrency:
 permissions:
   contents: read
 
-# The site is served from https://nitzanm23.github.io/retro-calculator/, so every asset URL
-# in the build starts with /retro-calculator/ (read by vite.config.js).
+# The site is served from https://nitzanm23.github.io/nm-79/, so every asset URL
+# in the build starts with /nm-79/ (read by vite.config.js).
 env:
-  DEPLOY_BASE: /retro-calculator/
+  DEPLOY_BASE: /nm-79/
 
 jobs:
   validate:
@@ -60,7 +60,7 @@ jobs:
       - name: Validate HTML
         run: npx --yes html-validate@11.21.1 --config .github/htmlvalidate.json dist/index.html
 
-      # Serves dist/ with "vite preview" under /retro-calculator/ and runs Lighthouse
+      # Serves dist/ with "vite preview" under /nm-79/ and runs Lighthouse
       # 3 times (Chrome is preinstalled on GitHub's Ubuntu runners). The build fails if
       # Accessibility, Best Practices or SEO drop below 95. Performance is a warning only.
       # The report link appears in the step log.

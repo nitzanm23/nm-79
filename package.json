@@ -1,5 +1,5 @@
 {
-  "name": "retro-calculator",
+  "name": "nm-79",
   "version": "1.0.0",
   "private": true,
   "description": "An 80s-style desk calculator with a seven-segment LCD, a printing paper tape, and memory keys, built with Vite and vanilla JavaScript.",

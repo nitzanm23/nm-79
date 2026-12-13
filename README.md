@@ -9,7 +9,7 @@
   <h3>An 80s-style desk calculator with a seven-segment LCD, a printing paper tape, and memory keys, built with Vite and vanilla JavaScript.</h3>
 
   <p>
-    <a href="https://nitzanm23.github.io/retro-calculator/">
+    <a href="https://nitzanm23.github.io/nm-79/">
       <img src="https://img.shields.io/badge/🌐_Live_Demo-Visit-4CAF50?style=for-the-badge" alt="Open the live demo" />
     </a>
   </p>
@@ -20,8 +20,8 @@
     <img src="https://img.shields.io/badge/PWA-5A0FC8?logo=pwa&logoColor=white" alt="Progressive Web App" />
     <img src="https://img.shields.io/badge/CSS3-1572B6?logo=css&logoColor=white" alt="CSS3" />
     <img src="https://img.shields.io/badge/Tests-Vitest-6E9F18?logo=vitest&logoColor=white" alt="Tested with Vitest" />
-    <a href="https://github.com/nitzanm23/retro-calculator/actions/workflows/ci.yml">
-      <img src="https://github.com/nitzanm23/retro-calculator/actions/workflows/ci.yml/badge.svg" alt="CI status" />
+    <a href="https://github.com/nitzanm23/nm-79/actions/workflows/ci.yml">
+      <img src="https://github.com/nitzanm23/nm-79/actions/workflows/ci.yml/badge.svg" alt="CI status" />
     </a>
   </p>
 
@@ -77,7 +77,7 @@ Under the look is a careful calculator. The engine is a pure state machine with 
 - **Focus that respects both inputs:** Mouse and touch presses do not move focus, so <kbd>Enter</kbd> always means equals. A keyboard user who tabs to a key can still press it with <kbd>Enter</kbd> or <kbd>Space</kbd>.
 - **Validated saved data:** Settings, memory, and every tape line are checked when they are loaded. Anything edited by hand or corrupt falls back to a default, and a blocked storage never breaks the calculator.
 - **No flash of the wrong finish:** A tiny script in `index.html` applies the saved finish (or the system scheme) before the first paint.
-- **One origin, many projects:** Storage keys follow the `retro-calculator:<name>:v1` convention because my projects share one GitHub Pages origin.
+- **One origin, many projects:** Storage keys follow the `nm-79:<name>:v1` convention because my projects share one GitHub Pages origin.
 
 ---
 
@@ -139,7 +139,7 @@ npm test
 ## 📁 Project Structure
 
 ```text
-retro-calculator/
+nm-79/
 ├── index.html            # the page: calculator, paper tape, shortcuts dialog, finish before first paint
 ├── vite.config.js        # build, base path (DEPLOY_BASE), and the PWA manifest
 ├── src/
@@ -184,7 +184,7 @@ Then open the address Vite prints (usually `http://localhost:5173`).
 
 ### CI & deployment
 
-Every push and pull request runs [`ci.yml`](.github/workflows/ci.yml): `npm run check`, the production build with `DEPLOY_BASE=/retro-calculator/`, `html-validate` on the built page, and Lighthouse CI, which fails the run if Accessibility, Best Practices, or SEO drop below 95. Pushes to `main` that pass publish that same `dist/` folder to GitHub Pages. Dependabot opens one grouped update a month for minor and patch versions of the npm packages, a separate pull request for each major version, and one grouped update for the workflow's actions.
+Every push and pull request runs [`ci.yml`](.github/workflows/ci.yml): `npm run check`, the production build with `DEPLOY_BASE=/nm-79/`, `html-validate` on the built page, and Lighthouse CI, which fails the run if Accessibility, Best Practices, or SEO drop below 95. Pushes to `main` that pass publish that same `dist/` folder to GitHub Pages. Dependabot opens one grouped update a month for minor and patch versions of the npm packages, a separate pull request for each major version, and one grouped update for the workflow's actions.
 
 ---
 

@@ -23,7 +23,7 @@ import { startApp } from "./app.js";
 /** localStorage, or a stand-in that keeps nothing when the browser blocks it. */
 function browserStorage() {
   try {
-    const probe = "retro-calculator:probe";
+    const probe = "nm-79:probe";
     localStorage.setItem(probe, "1");
     localStorage.removeItem(probe);
     return localStorage;
