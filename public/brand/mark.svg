@@ -1,31 +1,30 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="NM-79 Retro Calculator">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" role="img" aria-label="NM-79 Retro Calculator">
   <defs>
-    <linearGradient id="body" x1="0" y1="0" x2="0" y2="1">
-      <stop offset="0" stop-color="#3a3c41"/>
-      <stop offset="1" stop-color="#232427"/>
-    </linearGradient>
-    <linearGradient id="lcd" x1="0" y1="0" x2="0" y2="1">
-      <stop offset="0" stop-color="#c3cdaa"/>
-      <stop offset="1" stop-color="#a8b48f"/>
-    </linearGradient>
+    <clipPath id="tile"><rect width="48" height="48" rx="13"/></clipPath>
+    <linearGradient id="body" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#3a3c41"/><stop offset="1" stop-color="#232427"/></linearGradient>
+    <linearGradient id="lcd" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#c3cdaa"/><stop offset="1" stop-color="#a6b28d"/></linearGradient>
   </defs>
-  <rect width="64" height="64" rx="15" fill="url(#body)"/>
-  <rect x="9" y="9" width="46" height="18" rx="4" fill="url(#lcd)"/>
-  <g fill="#1f261a">
-    <rect x="34.5" y="11.5" width="6.5" height="2.2" rx="1"/>
-    <rect x="39.8" y="12.5" width="2.2" height="5.3" rx="1"/>
-    <rect x="39.8" y="18.2" width="2.2" height="5.3" rx="1"/>
-    <rect x="45.5" y="11.5" width="6.5" height="2.2" rx="1"/>
-    <rect x="50.8" y="12.5" width="2.2" height="5.3" rx="1"/>
-    <rect x="50.8" y="18.2" width="2.2" height="5.3" rx="1"/>
-    <rect x="45.5" y="22.3" width="6.5" height="2.2" rx="1"/>
-    <rect x="44.5" y="12.5" width="2.2" height="5.3" rx="1"/>
-    <rect x="45.5" y="16.9" width="6.5" height="2.2" rx="1"/>
+  <g clip-path="url(#tile)">
+    <rect width="48" height="48" fill="url(#body)"/>
+    <rect x="5" y="8" width="38" height="32" rx="6" fill="url(#lcd)"/>
+    <circle cx="9.4" cy="14" r="1.8" fill="#f2a93b"/>
+    <g transform="translate(24 24) skewX(-7) translate(-24 -24)">
+      <g fill="#1c2317">
+                <rect x="14.67" y="13.00" width="8.26" height="3.40" rx="1.2"/>
+        <rect opacity="0.12" x="14.67" y="31.60" width="8.26" height="3.40" rx="1.2"/>
+        <rect opacity="0.12" x="14.67" y="22.30" width="8.26" height="3.40" rx="1.2"/>
+        <rect opacity="0.12" x="12.80" y="14.87" width="3.40" height="8.28" rx="1.2"/>
+        <rect x="21.40" y="14.87" width="3.40" height="8.28" rx="1.2"/>
+        <rect opacity="0.12" x="12.80" y="24.85" width="3.40" height="8.28" rx="1.2"/>
+        <rect x="21.40" y="24.85" width="3.40" height="8.28" rx="1.2"/>
+        <rect x="29.67" y="13.00" width="8.26" height="3.40" rx="1.2"/>
+        <rect x="29.67" y="31.60" width="8.26" height="3.40" rx="1.2"/>
+        <rect x="29.67" y="22.30" width="8.26" height="3.40" rx="1.2"/>
+        <rect x="27.80" y="14.87" width="3.40" height="8.28" rx="1.2"/>
+        <rect x="36.40" y="14.87" width="3.40" height="8.28" rx="1.2"/>
+        <rect opacity="0.12" x="27.80" y="24.85" width="3.40" height="8.28" rx="1.2"/>
+        <rect x="36.40" y="24.85" width="3.40" height="8.28" rx="1.2"/>
+      </g>
+    </g>
   </g>
-  <rect x="9" y="32" width="13" height="10" rx="3" fill="#4b4e55"/>
-  <rect x="25.5" y="32" width="13" height="10" rx="3" fill="#4b4e55"/>
-  <rect x="42" y="32" width="13" height="10" rx="3" fill="#8b6a45"/>
-  <rect x="9" y="45" width="13" height="10" rx="3" fill="#4b4e55"/>
-  <rect x="25.5" y="45" width="13" height="10" rx="3" fill="#4b4e55"/>
-  <rect x="42" y="45" width="13" height="10" rx="3" fill="#f2a93b"/>
 </svg>

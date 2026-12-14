@@ -2,7 +2,10 @@
 
 <div align="center">
 
-  <img src="./public/brand/mark.svg" alt="NM-79 Retro Calculator logo" width="140" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./public/brand/logo-dark.svg" />
+    <img src="./public/brand/logo.svg" alt="NM-79 Retro Calculator logo" width="320" />
+  </picture>
 
   <h1>🧮 NM-79 Retro Calculator</h1>
 
@@ -219,7 +222,7 @@ Every push and pull request runs [`ci.yml`](.github/workflows/ci.yml): `npm run 
 
 ## 🙏 Credits & License
 
-- **Artwork:** The logo, app icons, and calculator design are my own.
+- **Artwork:** The logo, the mark, the app icons, and the calculator design are my own.
 - **Fonts:** [DSEG](https://www.keshikan.net/fonts-e.html) by keshikan (OFL 1.1, license in `src/assets/fonts/DSEG-LICENSE.txt`), [Space Grotesk](https://fonts.google.com/specimen/Space+Grotesk) and [IBM Plex Mono](https://fonts.google.com/specimen/IBM+Plex+Mono) (OFL 1.1, self-hosted with Fontsource).
 - **Icons:** [Lucide](https://lucide.dev/) (ISC).
 - **License:** My own code is released under the [MIT License](LICENSE). Third-party assets above keep their own terms.

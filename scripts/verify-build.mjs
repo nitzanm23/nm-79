@@ -24,6 +24,8 @@ const required = [
   "og-image.jpg",
   "sitemap.xml",
   "brand/mark.svg",
+  "brand/logo.svg",
+  "brand/logo-dark.svg",
 ];
 
 for (const file of required)
