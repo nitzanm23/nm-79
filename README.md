@@ -31,7 +31,7 @@
 </div>
 
 <p align="center">
-  <img src="./docs/demo.gif" alt="Calculator demo on desktop: the LCD powering on, calculations typed on the keyboard printing on the paper tape, a percent addition, switching to the cream finish, memory, and tearing off the tape" width="100%" />
+  <img src="./docs/demo.gif" alt="Calculator demo on desktop: the LCD powering on, calculations typed on the keyboard printing on the paper tape, a percent addition, switching to the cream finish, memory, and tearing off the tape" width="640" />
 </p>
 
 ---
