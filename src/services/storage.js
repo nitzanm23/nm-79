@@ -1,5 +1,5 @@
 /**
- * NM-79 Retro Calculator: saved data.
+ * NM-79: saved data.
  *
  * Settings, memory, and the paper tape are kept in localStorage. Every value is checked when it is
  * loaded: anything missing, edited by hand, or from another version falls back to a safe default,

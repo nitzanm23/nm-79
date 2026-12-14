@@ -4,10 +4,10 @@
 
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./public/brand/logo-dark.svg" />
-    <img src="./public/brand/logo.svg" alt="NM-79 Retro Calculator logo" width="320" />
+    <img src="./public/brand/logo.svg" alt="NM-79 logo" width="320" />
   </picture>
 
-  <h1>🧮 NM-79 Retro Calculator</h1>
+  <h1>🧮 NM-79</h1>
 
   <h3>An 80s-style desk calculator with a seven-segment LCD, a printing paper tape, and memory keys, built with Vite and vanilla JavaScript.</h3>
 
@@ -38,7 +38,7 @@
 
 ## 🎯 Overview
 
-**NM-79 Retro Calculator** recreates the feel of an 80s desk calculator in the browser: a seven-segment LCD with faint unlit segments, keys that travel down when pressed, a solar panel, slide switches, and a paper tape that prints every result beside it.
+**NM-79** is a retro calculator that recreates the feel of an 80s desk calculator in the browser: a seven-segment LCD with faint unlit segments, keys that travel down when pressed, a solar panel, slide switches, and a paper tape that prints every result beside it.
 
 Under the look is a careful calculator. The engine is a pure state machine with no `eval()`, follows operator precedence, rounds to the 12 digits the display can show (so `0.1 + 0.2` is `0.3`), and behaves like a real desk calculator for percent, repeated equals, memory, and C / AC. It is covered by 50 automated tests, works with the keyboard, and installs as an app that opens offline.
 

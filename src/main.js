@@ -1,5 +1,5 @@
 /**
- * NM-79 Retro Calculator: entry point.
+ * NM-79: entry point.
  *
  * Loads the fonts and styles, starts the calculator, and registers the service worker that makes
  * it work offline. A new version is applied only when the user chooses to reload.

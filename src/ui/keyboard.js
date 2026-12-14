@@ -1,5 +1,5 @@
 /**
- * NM-79 Retro Calculator: keyboard map.
+ * NM-79: keyboard map.
  *
  * Turns a key on the computer keyboard into a calculator key, so the engine sees the same input
  * from a click, a tap, or a key press.

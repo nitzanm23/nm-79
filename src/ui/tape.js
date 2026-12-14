@@ -1,5 +1,5 @@
 /**
- * NM-79 Retro Calculator: paper tape.
+ * NM-79: paper tape.
  *
  * Prints each result on the tape, newest first, and offers copying the whole roll or tearing it
  * off. Selecting a printed result puts it back on the display.

@@ -1,5 +1,5 @@
 /**
- * NM-79 Retro Calculator: key sound.
+ * NM-79: key sound.
  *
  * Short mechanical sounds made with the Web Audio API: a key click (a burst of filtered noise for
  * the key cap and a low thump for the switch) and the buzz of the tape printer. No audio files are

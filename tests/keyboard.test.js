@@ -1,5 +1,5 @@
 /**
- * NM-79 Retro Calculator: keyboard tests.
+ * NM-79: keyboard tests.
  *
  * The keyboard map and pasted numbers.
  */

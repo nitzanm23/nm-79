@@ -1,5 +1,5 @@
 /**
- * NM-79 Retro Calculator: calculator engine.
+ * NM-79: calculator engine.
  *
  * A pure state machine with no DOM: every key press takes the current state and returns a new one.
  * Expressions follow operator precedence (2 + 3 × 4 = 14), results are rounded to the 12 digits

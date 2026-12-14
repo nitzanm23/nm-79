@@ -1,5 +1,5 @@
 /**
- * NM-79 Retro Calculator: design tokens.
+ * NM-79: design tokens.
  *
  * Two finishes, like the two colors a desk calculator was sold in: graphite (dark) and cream
  * (light). The script in index.html sets data-finish before the first paint: the saved choice, or

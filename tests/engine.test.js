@@ -1,5 +1,5 @@
 /**
- * NM-79 Retro Calculator: engine tests.
+ * NM-79: engine tests.
  *
  * Typing, precedence, repeated equals, percent, sign, memory, C and AC, rounding, limits, and
  * errors, all through the same key presses the buttons and keyboard send.

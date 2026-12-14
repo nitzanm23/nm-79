@@ -1,5 +1,5 @@
 /**
- * NM-79 Retro Calculator: app.
+ * NM-79: app.
  *
  * Connects the engine to the page: keys, the keyboard, copy and paste, the paper tape, memory, the
  * slide switches, the shortcuts dialog, and the status messages. The engine decides what a key

@@ -1,6 +1,6 @@
 // @vitest-environment happy-dom
 /**
- * NM-79 Retro Calculator: app tests.
+ * NM-79: app tests.
  *
  * The real page in a simulated browser (happy-dom): keys, the keyboard, C and AC, the paper tape,
  * memory, the slide switches, and saving between visits.

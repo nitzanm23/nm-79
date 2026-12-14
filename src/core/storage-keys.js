@@ -1,5 +1,5 @@
 /**
- * NM-79 Retro Calculator: storage keys.
+ * NM-79: storage keys.
  *
  * Every key the app saves in the browser, in one place. The site shares its origin
  * (nitzanm23.github.io) with my other projects, so each key starts with the project name and ends

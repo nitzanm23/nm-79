@@ -1,5 +1,5 @@
 /**
- * NM-79 Retro Calculator: site tests.
+ * NM-79: site tests.
  *
  * Static checks with no browser: every element the scripts look for exists, ARIA references
  * resolve, every engine key has a button, local files and README links exist, and the page text

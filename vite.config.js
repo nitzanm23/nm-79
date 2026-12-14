@@ -1,5 +1,5 @@
 /**
- * NM-79 Retro Calculator: Vite config.
+ * NM-79: Vite config.
  *
  * Build settings and the PWA: manifest, icons, and the precached app, so the calculator opens
  * offline after the first visit. DEPLOY_BASE sets the base path, such as /nm-79/
@@ -23,7 +23,7 @@ export default defineConfig({
       ],
       manifest: {
         id: "./",
-        name: "NM-79 Retro Calculator",
+        name: "NM-79",
         short_name: "NM-79",
         description:
           "An 80s-style desk calculator with a seven-segment LCD, a printing paper tape, and memory keys.",

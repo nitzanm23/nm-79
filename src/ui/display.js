@@ -1,5 +1,5 @@
 /**
- * NM-79 Retro Calculator: LCD.
+ * NM-79: LCD.
  *
  * Shows the engine state on the display: the number, the expression line above it, the memory
  * and error flags, and the label of the clear key.

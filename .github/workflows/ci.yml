@@ -1,4 +1,4 @@
-# CI/CD for NM-79 Retro Calculator
+# CI/CD for NM-79
 #
 # On every push to main:  check, build and validate  ->  package dist/  ->  deploy to GitHub Pages
 # On every pull request:  check, build and validate only (nothing is published)

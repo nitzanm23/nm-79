@@ -1,5 +1,5 @@
 /**
- * NM-79 Retro Calculator: build check.
+ * NM-79: build check.
  *
  * Runs after "vite build" (npm run build) and fails the build if the page, icons, fonts,
  * manifest, or service worker are missing from dist/.

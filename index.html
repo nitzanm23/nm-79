@@ -1,7 +1,7 @@
 <!doctype html>
 <html lang="en">
   <!--
-    NM-79 Retro Calculator: page (portfolio demo).
+    NM-79: page (portfolio demo).
     Sections: Header, Calculator, Paper tape, Footer, Shortcuts dialog.
     The markup works on its own, and src/main.js adds the behavior.
   -->
@@ -18,7 +18,7 @@
     <meta name="theme-color" content="#1a1b1e" />
     <meta name="color-scheme" content="dark light" />
 
-    <title>NM-79 Retro Calculator | Desk Calculator with Paper Tape</title>
+    <title>NM-79 | Retro Desk Calculator with Paper Tape</title>
 
     <link rel="icon" href="/favicon.ico" sizes="32x32" />
     <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
@@ -29,10 +29,10 @@
 
     <!-- Social sharing preview (LinkedIn, Slack, WhatsApp, X). These require absolute URLs -->
     <meta property="og:type" content="website" />
-    <meta property="og:site_name" content="NM-79 Retro Calculator" />
+    <meta property="og:site_name" content="NM-79" />
     <meta
       property="og:title"
-      content="NM-79 Retro Calculator | Desk Calculator with Paper Tape"
+      content="NM-79 | Retro Desk Calculator with Paper Tape"
     />
     <meta
       property="og:description"
@@ -72,13 +72,21 @@
   <body>
     <!-- ========== HEADER ========== -->
     <header class="masthead">
-      <a
-        class="masthead__brand"
-        href="./"
-        aria-label="NM-79 Retro Calculator home"
-      >
-        <img src="/brand/mark.svg" width="32" height="32" alt="" />
-        <span>NM-79 <strong>Retro Calculator</strong></span>
+      <a class="masthead__brand" href="./" aria-label="NM-79 home">
+        <img
+          class="masthead__logo masthead__logo--dark"
+          src="/brand/logo-dark.svg"
+          width="115"
+          height="36"
+          alt=""
+        />
+        <img
+          class="masthead__logo masthead__logo--light"
+          src="/brand/logo.svg"
+          width="115"
+          height="36"
+          alt=""
+        />
       </a>
       <div class="masthead__actions">
         <a class="chip chip--tape" href="#tape">
@@ -110,7 +118,7 @@
     </header>
 
     <main class="desk">
-      <h1 class="visually-hidden">NM-79 Retro Calculator</h1>
+      <h1 class="visually-hidden">NM-79</h1>
 
       <!-- ========== CALCULATOR ========== -->
       <section class="device" aria-label="Calculator">
@@ -351,7 +359,7 @@
     <footer class="footer">
       <p>Retro calculator · Portfolio demonstration</p>
       <p>
-        &copy; <span data-year>2026</span> NM-79 Retro Calculator. Built by
+        &copy; <span data-year>2026</span> NM-79. Built by
         <a
           class="footer__credit"
           href="https://nm-dev.com"

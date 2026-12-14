@@ -1,5 +1,5 @@
 /**
- * NM-79 Retro Calculator: storage tests.
+ * NM-79: storage tests.
  *
  * Defaults, saving and loading, tampered data, the tape limit, a blocked storage, and the storage
  * key convention.

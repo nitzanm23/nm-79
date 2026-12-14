@@ -1,5 +1,5 @@
 /**
- * NM-79 Retro Calculator: ESLint config.
+ * NM-79: ESLint config.
  *
  * Recommended JavaScript rules, with Prettier handling formatting.
  */
