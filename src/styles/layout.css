@@ -28,11 +28,14 @@
 }
 
 .masthead__logo--light,
-:root[data-finish="cream"] .masthead__logo--dark {
+.footer__logo--light,
+:root[data-finish="cream"] .masthead__logo--dark,
+:root[data-finish="cream"] .footer__logo--dark {
   display: none;
 }
 
-:root[data-finish="cream"] .masthead__logo--light {
+:root[data-finish="cream"] .masthead__logo--light,
+:root[data-finish="cream"] .footer__logo--light {
   display: block;
 }
 
@@ -65,6 +68,14 @@
   color: var(--muted);
   font-size: 0.8125rem;
   text-align: center;
+}
+
+/* The logo above the credit lines, a little quieter than the masthead's */
+.footer__logo {
+  width: auto;
+  height: 30px;
+  margin: 0 auto 12px;
+  opacity: 0.9;
 }
 
 .footer__credit {
