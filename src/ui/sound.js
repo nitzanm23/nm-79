@@ -60,7 +60,7 @@ export function playPrint() {
   const motor = context.createOscillator();
   motor.type = "sawtooth";
   motor.frequency.setValueAtTime(95, now);
-  // Two short pulses, like a print head stepping twice
+  // Two short pulses, like a print head stepping twice.
   const gain = context.createGain();
   gain.gain.setValueAtTime(0, now);
   for (const start of [0, 0.09]) {

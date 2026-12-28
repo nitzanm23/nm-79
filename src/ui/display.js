@@ -48,7 +48,7 @@ export function createDisplay(root) {
     render(state, { blink = false } = {}) {
       value.textContent = displayText(state);
       // The line is right-to-left so a long expression keeps its end visible. The <bdi> keeps the
-      // expression itself reading left to right
+      // expression itself reading left to right.
       const line = document.createElement("bdi");
       line.dir = "ltr";
       line.textContent = state.error
@@ -67,7 +67,7 @@ export function createDisplay(root) {
 
       if (blink) {
         value.classList.remove("is-blink");
-        // Reading offsetWidth restarts the CSS animation
+        // Reading offsetWidth restarts the CSS animation.
         void value.offsetWidth;
         value.classList.add("is-blink");
       }

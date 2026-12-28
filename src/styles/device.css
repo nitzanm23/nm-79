@@ -24,7 +24,7 @@
   box-shadow: var(--shadow-device);
 }
 
-/* A fine brushed texture, kept very faint */
+/* A fine brushed texture, kept very faint. */
 .device::before {
   content: "";
   position: absolute;
@@ -138,7 +138,7 @@
   direction: rtl;
 }
 
-/* The digits sit on top of every segment drawn faintly, as on an unlit LCD */
+/* The digits sit on top of every segment drawn faintly, as on an unlit LCD. */
 .lcd__number {
   position: relative;
   margin-top: 4px;
@@ -157,7 +157,7 @@
   opacity: 0.07;
 }
 
-/* Power on: every segment lights for a moment, then the display settles on 0 */
+/* Power on: every segment lights for a moment, then the display settles on 0. */
 .lcd.is-booting .lcd__ghost {
   animation: lcd-boot-ghost 0.9s ease-out both;
 }
@@ -300,7 +300,7 @@
   filter: brightness(1.08);
 }
 
-/* Pressed by mouse, touch, or the keyboard (.is-pressed) */
+/* Pressed by mouse, touch, or the keyboard (.is-pressed). */
 .key:active,
 .key.is-pressed {
   transform: translateY(3px);

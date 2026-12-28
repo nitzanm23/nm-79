@@ -176,7 +176,7 @@ export function groupDigits(text) {
  */
 export function press(state, key) {
   const next = apply(state, key);
-  // A percent label belongs to one entry: any other change to the number drops it
+  // A percent label belongs to one entry: any other change to the number drops it.
   if (key !== "%" && next.state.label && next.state.entry !== state.entry) {
     next.state = { ...next.state, label: null };
   }
@@ -291,14 +291,14 @@ function inputOperator(state, op) {
 
 function equals(state) {
   if (state.error) return { state };
-  // A repeated "=" applies the last operation again: 2 + 3 = = gives 5, then 8
+  // A repeated "=" applies the last operation again: 2 + 3 = = gives 5, then 8.
   if (state.result) {
     if (!state.repeat) return { state };
     const tokens = [operand(state), state.repeat.op, state.repeat.operand];
     return finish(state, tokens, state.repeat);
   }
   if (!state.tokens.length) return { state };
-  // "2 + =" uses the number on the display as the second operand, giving 4
+  // "2 + =" uses the number on the display as the second operand, giving 4.
   const last = state.entry === null ? currentValue(state) : operand(state);
   const tokens = [...state.tokens, last];
   return finish(state, tokens, { op: tokens.at(-2), operand: valueOf(last) });

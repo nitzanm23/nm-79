@@ -70,7 +70,7 @@
   font-family: var(--font-print);
   font-size: 0.875rem;
   scrollbar-width: thin;
-  /* A torn, zigzag bottom edge */
+  /* A torn, zigzag bottom edge. */
   mask:
     linear-gradient(#000, #000) top / 100% calc(100% - 8px) no-repeat,
     conic-gradient(from -45deg at bottom, #0000, #000 1deg 89deg, #0000 90deg)
@@ -90,7 +90,7 @@
   animation: tape-feed 0.45s cubic-bezier(0.2, 0.8, 0.2, 1);
 }
 
-/* Lines restored from the saved tape do not replay the feed */
+/* Lines restored from the saved tape do not replay the feed. */
 .tape__entry.is-static {
   animation: none;
 }
@@ -168,7 +168,7 @@
   text-align: center;
 }
 
-/* The roll is torn off: it drops and tilts away */
+/* The roll is torn off: it drops and tilts away. */
 .tape__paper.is-tearing .tape__roll {
   animation: tape-tear 0.5s ease-in forwards;
 }

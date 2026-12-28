@@ -89,7 +89,7 @@ export function createTape(root, { onUse }) {
     print(entry, count) {
       roll.prepend(entryElement(entry, true));
       paper.scrollTo({ top: 0, behavior: "smooth" });
-      // Keep the page as light as the saved tape: drop lines past the limit
+      // Keep the page as light as the saved tape: drop lines past the limit.
       while (roll.children.length > count) roll.lastElementChild.remove();
       sync(count);
     },

@@ -50,7 +50,7 @@ export function startApp(storage) {
   /** Tells screen readers about a result, an error, or a memory change. */
   function announce(message) {
     announcer.textContent = "";
-    // A new text node is announced even when the message repeats
+    // A new text node is announced even when the message repeats.
     requestAnimationFrame(() => (announcer.textContent = message));
   }
 
@@ -107,7 +107,7 @@ export function startApp(storage) {
     if (touch) navigator.vibrate?.(8);
   }
 
-  // Keys keep the focus where it was on a mouse or touch press, so Enter still means "="
+  // Keys keep the focus where it was on a mouse or touch press, so Enter still means "=".
   keypad.addEventListener("pointerdown", (event) => {
     const button = event.target.closest("[data-key]");
     if (!button) return;
@@ -118,7 +118,7 @@ export function startApp(storage) {
   keypad.addEventListener("click", (event) => {
     const button = event.target.closest("[data-key]");
     if (!button) return;
-    // A keyboard activation (Enter or Space on a focused key) gets its feedback here
+    // A keyboard activation (Enter or Space on a focused key) gets its feedback here.
     if (event.detail === 0) feedback(button);
     handle(button.dataset.key);
   });
@@ -126,7 +126,7 @@ export function startApp(storage) {
   // --- Keyboard ---
   document.addEventListener("keydown", (event) => {
     if (document.querySelector("dialog[open]")) return;
-    // Enter and Space on a focused button or link keep their normal meaning
+    // Enter and Space on a focused button or link keep their normal meaning.
     const control = event.target.closest?.(
       "button, a, input, textarea, select",
     );
@@ -135,7 +135,7 @@ export function startApp(storage) {
     if (!key) return;
     event.preventDefault();
     // Typing means the keypad is used from the keyboard: release a focused key, so the next
-    // Enter means "=" rather than pressing that key again
+    // Enter means "=" rather than pressing that key again.
     if (event.target.closest?.(".keypad")) event.target.blur();
     const button = keypad.querySelector(
       `[data-key="${CSS.escape(key === "ac" ? "clear" : key)}"]`,
@@ -146,7 +146,7 @@ export function startApp(storage) {
 
   // --- Copy and paste ---
   document.addEventListener("copy", (event) => {
-    // Selected text on the page is copied as usual
+    // Selected text on the page is copied as usual.
     if (String(getSelection())) return;
     if (state.error) return;
     const value = displayText(state);
@@ -238,7 +238,7 @@ export function startApp(storage) {
     applyFinish();
   });
 
-  // Follows the system scheme live until a finish is chosen
+  // Follows the system scheme live until a finish is chosen.
   system.addEventListener("change", () => {
     if (!settings.finish) applyFinish();
   });
@@ -251,7 +251,7 @@ export function startApp(storage) {
   dialog
     .querySelector("[data-close]")
     .addEventListener("click", () => dialog.close());
-  // A click on the backdrop (outside the dialog box) closes it
+  // A click on the backdrop (outside the dialog box) closes it.
   dialog.addEventListener("click", (event) => {
     if (event.target === dialog) dialog.close();
   });

@@ -53,14 +53,14 @@ assert.ok(
 );
 
 // --- Service worker ---
-// The app shell answers page addresses only. Files like sitemap.xml must come from the server
+// The app shell answers page addresses only. Files like sitemap.xml must come from the server.
 assert.ok(
   readFileSync("dist/sw.js", "utf8").includes("denylist"),
   "The service worker would answer sitemap.xml with the app shell",
 );
 
 // --- Fonts ---
-// The LCD font must ship with the build: without it the display falls back to a plain font
+// The LCD font must ship with the build: without it the display falls back to a plain font.
 const fonts = readdirSync("dist/assets").filter((file) =>
   file.endsWith(".woff2"),
 );

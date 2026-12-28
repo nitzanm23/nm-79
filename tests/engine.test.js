@@ -106,7 +106,7 @@ test("the tape shows a percent as it was typed", () => {
   assert.deepEqual(run("2 0 0 * 1 5 % =").tape, [
     { expression: "200 × 15%", result: "30" },
   ]);
-  // Changing the number after % drops the label
+  // Changing the number after % drops the label.
   assert.equal(run("2 0 0 + 1 0 % neg =").tape[0].expression, "200 + -20");
 });
 
