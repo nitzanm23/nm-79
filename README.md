@@ -157,7 +157,7 @@ nm-79/
 ├── tests/                # Vitest suites (engine, storage, keyboard, app, site)
 ├── scripts/              # verify-build.mjs: checks dist/ after every build
 ├── docs/                 # README screenshots, demo GIF, signatures
-└── .github/              # CI workflow, Dependabot, html-validate and Lighthouse settings
+└── .github/              # CI workflow, Dependabot, html-validate, and Lighthouse settings
 ```
 
 ---

@@ -69,4 +69,6 @@ assert.ok(
   "The LCD font is missing from the build",
 );
 
-console.log("Build verified: page, icons, fonts, manifest and service worker.");
+console.log(
+  "Build verified: page, icons, fonts, manifest, and service worker.",
+);
